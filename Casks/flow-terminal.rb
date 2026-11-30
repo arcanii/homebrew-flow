@@ -2,8 +2,7 @@ cask "flow-terminal" do
   version "0.1.50"
   sha256 "081c71bd7699d405ba8f9b7d8e1304a8519201c0628e95ea4a9e64e079a1d6a3"
 
-  url "https://github.com/arcanii/Flow-releases/releases/download/v#{version}-macos/Flow-#{version}-macos.dmg",
-      verified: "github.com/arcanii/Flow-releases/"
+  url "https://github.com/arcanii/Flow-releases/releases/download/v#{version}-macos/Flow-#{version}-macos.dmg"
   name "Flow"
   desc "Terminal emulator with a liquid-glass look and a built-in AI assistant"
   homepage "https://github.com/arcanii/Flow-Terminal"
