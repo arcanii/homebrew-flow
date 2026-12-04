@@ -1,6 +1,6 @@
 cask "flow-terminal" do
-  version "0.1.50"
-  sha256 "081c71bd7699d405ba8f9b7d8e1304a8519201c0628e95ea4a9e64e079a1d6a3"
+  version "0.1.51"
+  sha256 "e06d75508b6f473ebf1766bf9895530c0b1476525297270eeec11d20527a229a"
 
   url "https://github.com/arcanii/Flow-releases/releases/download/v#{version}-macos/Flow-#{version}-macos.dmg"
   name "Flow"
