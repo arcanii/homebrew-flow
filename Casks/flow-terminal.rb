@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "flow-terminal" do
-  version "0.1.52.2"
-  sha256 "6b9ddcd19071f1a29f9eca5cb1080a8890c95a67d7212733d075fcfea4b19d89"
+  version "0.1.52.3"
+  sha256 "1bab420a904bca1ca3a1285be0dc53e2373e57b18211df0db543ca03af2fcfd9"
 
   url "https://github.com/arcanii/Flow-releases/releases/download/v#{version}-macos/Flow-#{version}-macos.dmg"
   name "Flow"
